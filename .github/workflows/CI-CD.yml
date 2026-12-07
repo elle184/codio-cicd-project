@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+      - name: Go to Application Folder
+        run: cd ci-cd-sample-app
       - name: Install Dependencies
         run: yarn build
       - name: Build
