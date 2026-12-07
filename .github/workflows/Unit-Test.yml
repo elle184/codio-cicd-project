@@ -10,9 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install Dependencies
-        run: npx yarn
+        run: npx yarn --cwd ci-cd-sample-app
       - uses: actions/download-artifact@v4
         with:
           path: dist
       - name: Run Tests
-        run: npx yarn test
+        run: npx yarn --cwd ci-cd-sample-app test
