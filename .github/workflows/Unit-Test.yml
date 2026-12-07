@@ -1,6 +1,6 @@
 name: Unit Test
 on:
-  workflow-run:
+  workflow_run:
     workflows: ["CI-CD"]
     types: 
       - completed
